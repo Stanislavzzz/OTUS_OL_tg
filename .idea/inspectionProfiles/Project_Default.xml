@@ -1,0 +1,46 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="amqp" />
+          <option value="asgiref" />
+          <option value="beautifulsoup4" />
+          <option value="billiard" />
+          <option value="celery" />
+          <option value="click" />
+          <option value="click-didyoumean" />
+          <option value="click-plugins" />
+          <option value="click-repl" />
+          <option value="cron-descriptor" />
+          <option value="Django" />
+          <option value="django-celery-beat" />
+          <option value="django-timezone-field" />
+          <option value="django_celery_results" />
+          <option value="Faker" />
+          <option value="iniconfig" />
+          <option value="kombu" />
+          <option value="packaging" />
+          <option value="pillow" />
+          <option value="pluggy" />
+          <option value="prompt_toolkit" />
+          <option value="Pygments" />
+          <option value="pytest" />
+          <option value="pytest-django" />
+          <option value="pytest-mock" />
+          <option value="python-crontab" />
+          <option value="python-dateutil" />
+          <option value="redis" />
+          <option value="six" />
+          <option value="soupsieve" />
+          <option value="sqlparse" />
+          <option value="typing_extensions" />
+          <option value="tzdata" />
+          <option value="vine" />
+          <option value="wcwidth" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
